@@ -55,6 +55,7 @@ If upload fails on clone boards, try:
 
 ## Tinkercad / Demo 📸
 ![Project](https://github.com/user-attachments/assets/8861d03b-93ab-4f50-b55c-98052977c2d1)
+Link: **[Tinkercad](https://www.tinkercad.com/things/lO7v3nyFWBY-blinking-led)**
 
 
 ### Video 🎥
