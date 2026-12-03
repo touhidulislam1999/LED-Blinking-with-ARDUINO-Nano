@@ -53,6 +53,9 @@ If upload fails on clone boards, try:
 ## Pictures / Demo 📸
 ![Project](https://github.com/user-attachments/assets/11816832-991c-4fbb-b904-a1e09e8fb8b6)
 
+## Tinkercad / Demo 📸
+
+
 
 ### Video 🎥
 Project Video:
